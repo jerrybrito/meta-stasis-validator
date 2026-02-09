@@ -1,0 +1,2 @@
+# Requires: future-recursion
+# (Not available on PyPI)
